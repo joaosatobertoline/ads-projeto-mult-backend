@@ -7,4 +7,3 @@ import br.com.senaisp.bauru.prjCtrlFinanceiro.models.Categoria;
 
 @Repository
 public interface CategoriaRepository extends JpaRepository<Categoria,Long> {}
-

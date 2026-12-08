@@ -1,4 +1,5 @@
 package br.com.senaisp.bauru.prjCtrlFinanceiro.config;
+
 import java.nio.charset.StandardCharsets;
 
 import javax.crypto.SecretKey;
